@@ -1,3 +1,10 @@
-[gd_scene format=3 uid="uid://0m2nswxv8f25"]
+[gd_scene load_steps=2 format=3 uid="uid://0m2nswxv8f25"]
+
+[ext_resource type="PackedScene" uid="uid://grtmwcpn3qpo" path="res://Scenes/player_boat.tscn" id="1_l756w"]
 
 [node name="Main Game" type="Node2D"]
+
+[node name="Player Boat" parent="." instance=ExtResource("1_l756w")]
+
+[node name="Camera2D" type="Camera2D" parent="Player Boat"]
+position_smoothing_enabled = true
