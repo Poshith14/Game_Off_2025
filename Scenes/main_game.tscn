@@ -1,8 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://0m2nswxv8f25"]
+[gd_scene load_steps=3 format=3 uid="uid://0m2nswxv8f25"]
 
 [ext_resource type="PackedScene" uid="uid://grtmwcpn3qpo" path="res://Scenes/player_boat.tscn" id="1_l756w"]
+[ext_resource type="Texture2D" uid="uid://c5lslrduw6ai6" path="res://icon.svg" id="1_pu3va"]
 
 [node name="Main Game" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(9.755, 9.755)
+texture = ExtResource("1_pu3va")
 
 [node name="Player Boat" parent="." instance=ExtResource("1_l756w")]
 
