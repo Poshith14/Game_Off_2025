@@ -1,8 +1,10 @@
-[gd_scene load_steps=9 format=3 uid="uid://ct3rhdiabkqqt"]
+[gd_scene load_steps=11 format=3 uid="uid://ct3rhdiabkqqt"]
 
 [ext_resource type="Script" uid="uid://d1y8002ntqau6" path="res://Scripts/puzzle.gd" id="1_3jck1"]
 [ext_resource type="Shader" uid="uid://dsqn4cf2pyqsj" path="res://Shaders/a.gdshader" id="2_3jck1"]
 [ext_resource type="Texture2D" uid="uid://bwygy217vghlr" path="res://Assets/Oscilloscope_upd.png" id="2_16bgh"]
+[ext_resource type="Texture2D" uid="uid://b7o7goq7ebba8" path="res://Assets/Oscilloscope1.png" id="2_otfrl"]
+[ext_resource type="Texture2D" uid="uid://605su72c5pfe" path="res://Assets/Oscilloscope2.png" id="3_4ekql"]
 [ext_resource type="Texture2D" uid="uid://dporbrsq4vmpa" path="res://Assets/OS_rotator.png" id="3_5qhan"]
 [ext_resource type="Texture2D" uid="uid://bigp6beo7snm5" path="res://Assets/OS_slider.png" id="4_otfrl"]
 
@@ -52,6 +54,18 @@ shader_parameter/progress = 1.0
 position = Vector2(-200, 23)
 scale = Vector2(5.8125, 5.390625)
 texture = ExtResource("2_16bgh")
+
+[node name="Oscilloscope1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-200, 23)
+scale = Vector2(5.813, 5.391)
+texture = ExtResource("2_otfrl")
+
+[node name="Oscilloscope2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-200, 23)
+scale = Vector2(5.813, 5.391)
+texture = ExtResource("3_4ekql")
 
 [node name="Control" type="Control" parent="."]
 layout_mode = 3
