@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bw7v3j1uxu4vv"]
+
+[ext_resource type="MeshLibrary" uid="uid://c5k7fvx5tipuq" path="res://Assets/Map assets 3D/tiles.tres" id="1_a02cp"]
+
+[node name="World" type="Node3D"]
+
+[node name="Environment" type="Node3D" parent="."]
+
+[node name="GridMap" type="GridMap" parent="Environment"]
+mesh_library = ExtResource("1_a02cp")
