@@ -1,4 +1,4 @@
-[gd_scene load_steps=40 format=3 uid="uid://fabkvu2j063t"]
+[gd_scene load_steps=40 format=3 uid="uid://i5na4udu5oqy"]
 
 [ext_resource type="PackedScene" uid="uid://gkqomnk0e4uv" path="res://Assets/Map assets 3D/block-grass-corner-low.fbx" id="1_6kra7"]
 [ext_resource type="PackedScene" uid="uid://cnejd3sdc4ohw" path="res://Assets/Map assets 3D/block-grass-corner-overhang-low.fbx" id="2_e8q2b"]

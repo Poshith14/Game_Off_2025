@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="Game_Off"
-run/main_scene="uid://0m2nswxv8f25"
-config/features=PackedStringArray("4.5", "GL Compatibility")
+run/main_scene="res://Scenes/main_game.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [input]

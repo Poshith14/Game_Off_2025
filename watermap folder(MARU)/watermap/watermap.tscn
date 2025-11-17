@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://bam3sa70xn54w"]
+
+[ext_resource type="Shader" uid="uid://ci1ii0t15yodk" path="res://watermap folder(MARU)/watermap/watermap.tres" id="1_qggpe"]
+[ext_resource type="PackedScene" uid="uid://b2hr1412mpbn4" path="res://watermap folder(MARU)/watermap/PalmTree_05.fbx" id="2_6qunx"]
+[ext_resource type="PackedScene" uid="uid://cuefvub3bo6f0" path="res://watermap folder(MARU)/watermap/Rock_01.fbx" id="3_734gs"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_twy5r"]
+render_priority = 0
+shader = ExtResource("1_qggpe")
+shader_parameter/ColorParameter = Color(0, 0.678613, 0.680609, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sjxdl"]
+material = SubResource("ShaderMaterial_twy5r")
+size = Vector2(10, 10)
+subdivide_width = 20
+subdivide_depth = 20
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_sjxdl")
+
+[node name="PalmTree_05" parent="." instance=ExtResource("2_6qunx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019251, -0.291274, -0.261086)
+
+[node name="Rock_01" parent="." instance=ExtResource("3_734gs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.50991, 0.0311663, -0.119828)
+
+[node name="Rock_01" parent="Rock_01" instance=ExtResource("3_734gs")]
+transform = Transform3D(0.89325, -0.063457, 0.445059, -0.130588, 0.910676, 0.391939, -0.430176, -0.408219, 0.805174, 0.208597, -0.167958, -0.827933)
