@@ -1,8 +1,8 @@
 [gd_scene load_steps=6 format=3 uid="uid://bam3sa70xn54w"]
 
-[ext_resource type="Shader" uid="uid://ci1ii0t15yodk" path="res://watermap folder(MARU)/watermap/watermap.tres" id="1_qggpe"]
-[ext_resource type="PackedScene" uid="uid://b2hr1412mpbn4" path="res://watermap folder(MARU)/watermap/PalmTree_05.fbx" id="2_6qunx"]
-[ext_resource type="PackedScene" uid="uid://cuefvub3bo6f0" path="res://watermap folder(MARU)/watermap/Rock_01.fbx" id="3_734gs"]
+[ext_resource type="Shader" uid="uid://ci1ii0t15yodk" path="res://watermap/watermap.tres" id="1_qggpe"]
+[ext_resource type="PackedScene" uid="uid://b2hr1412mpbn4" path="res://watermap/PalmTree_05.fbx" id="2_6qunx"]
+[ext_resource type="PackedScene" uid="uid://cuefvub3bo6f0" path="res://watermap/Rock_01.fbx" id="3_734gs"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_twy5r"]
 render_priority = 0

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cuefvub3bo6f0"
-path="res://.godot/imported/Rock_01.fbx-47fa8a942de324e2eafe14964b807251.scn"
+path="res://.godot/imported/Rock_01.fbx-39e081ae58011ed448d3086a218e5d79.scn"
 
 [deps]
 
-source_file="res://watermap folder(MARU)/watermap/Rock_01.fbx"
-dest_files=["res://.godot/imported/Rock_01.fbx-47fa8a942de324e2eafe14964b807251.scn"]
+source_file="res://watermapbyMARU/watermap/Rock_01.fbx"
+dest_files=["res://.godot/imported/Rock_01.fbx-39e081ae58011ed448d3086a218e5d79.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b2hr1412mpbn4"
-path="res://.godot/imported/PalmTree_05.fbx-e623ec296f1df1185c272194c426c6f8.scn"
+path="res://.godot/imported/PalmTree_05.fbx-5ff642e43911e62c7c7480b409507150.scn"
 
 [deps]
 
-source_file="res://watermap folder(MARU)/watermap/PalmTree_05.fbx"
-dest_files=["res://.godot/imported/PalmTree_05.fbx-e623ec296f1df1185c272194c426c6f8.scn"]
+source_file="res://watermapbyMARU/watermap/PalmTree_05.fbx"
+dest_files=["res://.godot/imported/PalmTree_05.fbx-5ff642e43911e62c7c7480b409507150.scn"]
 
 [params]
 
