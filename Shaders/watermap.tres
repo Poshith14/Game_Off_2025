@@ -26,8 +26,8 @@ fractal_type = 0
 cellular_distance_function = 1
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5dh3h"]
-seamless = true
 noise = SubResource("FastNoiseLite_rd0an")
+seamless = true
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_2for5"]
 texture = SubResource("NoiseTexture2D_5dh3h")
@@ -49,8 +49,8 @@ fractal_type = 0
 cellular_distance_function = 1
 
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jefiw"]
-seamless = true
 noise = SubResource("FastNoiseLite_qefwg")
+seamless = true
 
 [sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_h66a1"]
 texture = SubResource("NoiseTexture2D_jefiw")
@@ -86,7 +86,7 @@ operator = 2
 
 [resource]
 code = "shader_type spatial;
-render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_lambert, specular_schlick_ggx;
+render_mode blend_mix, depth_draw_opaque, depth_test_default, cull_back, diffuse_lambert, specular_schlick_ggx;
 
 uniform sampler2D tex_vtx_4;
 uniform vec4 ColorParameter : source_color = vec4(0.000000, 0.141176, 0.682353, 1.000000);
@@ -123,7 +123,7 @@ void vertex() {
 
 
 // MultiplyAdd:7
-	vec4 n_out7p0 = fma(n_out4p0, vec4(n_out8p0, 0.0), vec4(n_out6p0, 0.0));
+	vec4 n_out7p0 = (n_out4p0 * vec4(n_out8p0, 0.0)) + vec4(n_out6p0, 0.0);
 
 
 // Output:0

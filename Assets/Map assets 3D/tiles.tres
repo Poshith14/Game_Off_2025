@@ -1,6 +1,6 @@
 [gd_resource type="MeshLibrary" load_steps=197 format=4 uid="uid://c5k7fvx5tipuq"]
 
-[ext_resource type="Texture2D" uid="uid://bwviw77fcrtjq" path="res://Assets/Map assets 3D/colormap.png" id="1_oconv"]
+[ext_resource type="Texture2D" uid="uid://d10p2s02tggwq" path="res://Assets/Map assets 3D/colormap.png" id="1_oconv"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v7l3i"]
 resource_name = "colormap"
