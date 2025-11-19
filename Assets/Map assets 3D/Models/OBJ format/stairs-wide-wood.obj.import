@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7imbrjp465rc"
+path="res://.godot/imported/stairs-wide-wood.obj-10d57a5bf99f45174d9b2e502544a86f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stairs-wide-wood.obj-10d57a5bf99f45174d9b2e502544a86f.mesh"]
+
+source_file="res://Assets/Map assets 3D/Models/OBJ format/stairs-wide-wood.obj"
+dest_files=["res://.godot/imported/stairs-wide-wood.obj-10d57a5bf99f45174d9b2e502544a86f.mesh", "res://.godot/imported/stairs-wide-wood.obj-10d57a5bf99f45174d9b2e502544a86f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
