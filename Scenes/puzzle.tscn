@@ -1,6 +1,6 @@
 [gd_scene load_steps=11 format=3 uid="uid://ct3rhdiabkqqt"]
 
-[ext_resource type="Script" uid="uid://d1y8002ntqau6" path="res://Scripts/puzzle.gd" id="1_3jck1"]
+[ext_resource type="Script" path="res://Scripts/puzzle.gd" id="1_3jck1"]
 [ext_resource type="Shader" uid="uid://dsqn4cf2pyqsj" path="res://Shaders/a.gdshader" id="2_3jck1"]
 [ext_resource type="Texture2D" uid="uid://bwygy217vghlr" path="res://Assets/Oscilloscope_upd.png" id="2_16bgh"]
 [ext_resource type="Texture2D" uid="uid://b7o7goq7ebba8" path="res://Assets/Oscilloscope1.png" id="2_otfrl"]

@@ -35,3 +35,6 @@ func _input(event: InputEvent) -> void:
 		
 		camera_pivot.rotation.x = event.relative.y / sensitivity
 		camera_pivot.rotation.x = clamp(camera_pivot.rotation.x, deg_to_rad(-45), deg_to_rad(90))
+
+func _ready() -> void:
+	pass

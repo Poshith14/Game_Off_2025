@@ -1,0 +1,12 @@
+~ start
+???: Oh hey, You're awake.
+You: Where[wait=1] am I?
+???: On some random island in the middle of the sea.
+You: Oh, I remember. I got swept by a huge [wave]WAVE[/wave].
+???: Yep, and here you are. That wave is a curse bestowed on us. I assume you were close by when it was angry.
+You: I guess. What is this [shake]Curse[/shake]?
+???: Long time ago there was an Enchanted Rune Rock. People used to worship it. One day it broke. Thus it unleashed its [shake]Curse[/shake] upon us.
+You: I see, how can i fix it?
+???: It is simple. Take this device. Go to the locations i have marked in your map. Use the device there. Come back to me after you do the 3 locations.
+You: Okay. But why can't you do it.
+???: I can't swim,[wait=0.5] dummy.
