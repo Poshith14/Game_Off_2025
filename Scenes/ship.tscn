@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://b2bl801q37blq"]
+
+[ext_resource type="Texture2D" uid="uid://c1r3owbc774rt" path="res://Assets/textures/colormap.png" id="1_4qyt1"]
+[ext_resource type="Script" uid="uid://oj5ulri84wkl" path="res://Scripts/ship.gd" id="1_xxxu3"]
+[ext_resource type="ArrayMesh" uid="uid://dbl5khaq1hnq1" path="res://Assets/boat-fishing-small.obj" id="2_xxxu3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ejuo"]
+albedo_texture = ExtResource("1_4qyt1")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8aq7e"]
+size = Vector3(1.6025391, 2.331543, 3.890358)
+
+[node name="Ship" type="RigidBody3D"]
+linear_damp = 1.0
+angular_damp = 1.0
+script = ExtResource("1_xxxu3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_6ejuo")
+mesh = ExtResource("2_xxxu3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6657715, 0.020168304)
+shape = SubResource("BoxShape3D_8aq7e")
+
+[node name="H" type="Node3D" parent="."]
+
+[node name="V" type="Node3D" parent="H"]
+
+[node name="Camera3D" type="Camera3D" parent="H/V"]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 2.435009, -4.2714605)
+
+[node name="Floaty" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -2)
+
+[node name="Floaty2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -2)
+
+[node name="Floaty3" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 2)
+
+[node name="Floaty4" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 2)
