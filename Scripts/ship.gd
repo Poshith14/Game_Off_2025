@@ -1,4 +1,5 @@
 extends RigidBody3D
+@onready var actionable_finder: Area3D = $ActionableFinder
 
 var mouse_movement = Vector2()
 # Called when the node enters the scene tree for the first time.
@@ -6,6 +7,10 @@ func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("Interact"):
+		var actionables = actionable_finder.get_overlapping_areas()
+		if actionables.size() > 0:
+			actionables[0]._action()
 	if event is InputEventMouseMotion:
 		mouse_movement -= event.relative
 		

@@ -66,7 +66,7 @@ MarginContainer/constants/margin_top = 15
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_qkmqt")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nrerx"]
-bg_color = Color(0.49373686, 0.5024298, 0.47199273, 1)
+bg_color = Color(0.27147916, 0.40598848, 0.51140296, 1)
 skew = Vector2(0.135, 0)
 border_width_left = 2
 border_width_top = 2

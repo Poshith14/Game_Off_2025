@@ -33,10 +33,6 @@ window/stretch/mode="viewport"
 
 enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 
-[global_group]
-
-Player=""
-
 [input]
 
 move_fwd={
@@ -82,6 +78,10 @@ Interact={
 [internationalization]
 
 locale/translations_pot_files=PackedStringArray("res://Dialogues/Opening.dialogue")
+
+[layer_names]
+
+3d_physics/layer_5="Actionables"
 
 [rendering]
 

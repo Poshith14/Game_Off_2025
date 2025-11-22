@@ -1,14 +1,18 @@
-[gd_scene load_steps=8 format=3 uid="uid://bw7v3j1uxu4vv"]
+[gd_scene load_steps=11 format=3 uid="uid://bw7v3j1uxu4vv"]
 
 [ext_resource type="Script" uid="uid://dmr3u6okxfvsv" path="res://Scripts/world.gd" id="1_fo5ed"]
 [ext_resource type="MeshLibrary" uid="uid://cg4ww75s7ci0m" path="res://Scenes/tiles set.tres" id="1_go701"]
 [ext_resource type="PackedScene" uid="uid://bam3sa70xn54w" path="res://Scenes/watermap.tscn" id="2_go701"]
 [ext_resource type="PackedScene" uid="uid://6k1p2ucuvtjm" path="res://Assets/Map assets 3D/Rabbit-402.fbx" id="4_8j60k"]
+[ext_resource type="PackedScene" uid="uid://lpj5kn8q7yt" path="res://Scenes/actionable.tscn" id="5_5ukr8"]
 [ext_resource type="PackedScene" uid="uid://b2bl801q37blq" path="res://Scenes/ship.tscn" id="5_fo5ed"]
+[ext_resource type="Resource" uid="uid://becrdmf6urgg4" path="res://Dialogues/Opening.dialogue" id="6_o06y3"]
 
 [sub_resource type="Environment" id="Environment_5a7ea"]
 
 [sub_resource type="Compositor" id="Compositor_k7acu"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_o06y3"]
 
 [node name="World" type="Node3D"]
 script = ExtResource("1_fo5ed")
@@ -47,5 +51,21 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5282838, -80.76978)
 [node name="Rabbit-402" parent="." instance=ExtResource("4_8j60k")]
 transform = Transform3D(-1.984045, 0, 0.06155409, 0, 1.9850003, 0, -0.061554093, 0, -1.9840453, -1.1750846, 1.137442, -83.046196)
 
-[node name="Ship" parent="." instance=ExtResource("5_fo5ed")]
+[node name="Actionable" parent="Rabbit-402" instance=ExtResource("5_5ukr8")]
+dialogue_resource = ExtResource("6_o06y3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rabbit-402/Actionable"]
+transform = Transform3D(5.76, 0, 1.7303762e-08, 0, 5.76, 0, -1.7303762e-08, 0, 5.76, 0, 0, 0)
+shape = SubResource("SphereShape3D_o06y3")
+
+[node name="Label3D" type="Label3D" parent="Rabbit-402/Actionable"]
+transform = Transform3D(0.5037302, 0, 0.006972288, 0, 0.5037784, 0, -0.0069722896, 0, 0.5037301, 0.051315308, 0.68003684, 0.56926346)
+visible = false
+pixel_size = 0.007
+text = "Press Z"
+
+[node name="Ship" parent="." groups=["player"] instance=ExtResource("5_fo5ed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4884777, -0.5942068, -101.902275)
+
+[connection signal="body_entered" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_entered"]
+[connection signal="body_exited" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_exited"]
