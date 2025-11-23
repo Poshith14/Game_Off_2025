@@ -1,6 +1,7 @@
-[gd_scene load_steps=11 format=3 uid="uid://ct3rhdiabkqqt"]
+[gd_scene load_steps=12 format=3 uid="uid://ct3rhdiabkqqt"]
 
-[ext_resource type="Script" path="res://Scripts/puzzle.gd" id="1_3jck1"]
+[ext_resource type="Script" uid="uid://d1y8002ntqau6" path="res://Scripts/puzzle.gd" id="1_3jck1"]
+[ext_resource type="Script" uid="uid://bla5vf5ekf4fs" path="res://Scripts/puzzle_sig.gd" id="1_4ekql"]
 [ext_resource type="Shader" uid="uid://dsqn4cf2pyqsj" path="res://Shaders/a.gdshader" id="2_3jck1"]
 [ext_resource type="Texture2D" uid="uid://bwygy217vghlr" path="res://Assets/Oscilloscope_upd.png" id="2_16bgh"]
 [ext_resource type="Texture2D" uid="uid://b7o7goq7ebba8" path="res://Assets/Oscilloscope1.png" id="2_otfrl"]
@@ -49,6 +50,7 @@ shader_parameter/progress = 1.0
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_16bgh"]
 
 [node name="Puzzle" type="Node2D"]
+script = ExtResource("1_4ekql")
 
 [node name="Oscilloscope" type="Sprite2D" parent="."]
 position = Vector2(-200, 23)
@@ -73,6 +75,7 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_3jck1")
+metadata/_edit_use_anchors_ = true
 
 [node name="WF Q" type="ColorRect" parent="Control"]
 material = SubResource("ShaderMaterial_70s6q")
@@ -81,6 +84,7 @@ offset_left = -163.0
 offset_top = -47.0
 offset_right = -48.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="WF A" type="ColorRect" parent="Control"]
 material = SubResource("ShaderMaterial_3jck1")
@@ -89,6 +93,7 @@ offset_left = -164.0
 offset_top = 39.0
 offset_right = -49.0
 offset_bottom = 96.0
+metadata/_edit_use_anchors_ = true
 
 [node name="HSlider" type="HSlider" parent="Control"]
 layout_mode = 0
@@ -103,6 +108,7 @@ theme_override_icons/grabber_disabled = ExtResource("4_otfrl")
 theme_override_styles/slider = SubResource("StyleBoxFlat_16bgh")
 max_value = 1.0
 step = 0.001
+metadata/_edit_use_anchors_ = true
 
 [node name="rotator" type="Sprite2D" parent="Control"]
 position = Vector2(-263, 61.000004)
