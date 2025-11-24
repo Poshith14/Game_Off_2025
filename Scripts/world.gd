@@ -6,6 +6,9 @@ extends Node3D
 @onready var canvas_layer: CanvasLayer = $CanvasLayer
 @onready var puzzle_hotspot: Area3D = $Hotspots/PuzzleHotspot
 
+var puzzle_scene := preload("res://Scenes/puzzle.tscn")
+var current_puzzle: Node2D = null
+
 func _ready():
 	# Connect once safely
 	if puzzle.has_signal("puzzle_done"):
@@ -22,6 +25,17 @@ func _on_actionable_body_exited(body: Node3D) -> void:
 
 
 func open_task():
+	# Delete old puzzle if still hanging around
+	if current_puzzle and is_instance_valid(current_puzzle):
+		current_puzzle.queue_free()
+
+	# Instance new puzzle
+	current_puzzle = puzzle_scene.instantiate()
+	canvas_layer.add_child(current_puzzle)
+
+	# Connect its signal (fresh every time)
+	current_puzzle.puzzle_done.connect(_on_puzzle_done)
+
 	canvas_layer.visible = true
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
@@ -35,3 +49,4 @@ func _on_puzzle_hotspot_body_entered(body: Node3D) -> void:
 func _on_puzzle_done():
 	canvas_layer.visible = false
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	puzzle_hotspot.queue_free()

@@ -109,42 +109,6 @@ player = NodePath("../../../Ship")
 max_distance = 50.785
 max_scale = 10.52
 
-[node name="PuzzleHotspot2" parent="Hotspots" instance=ExtResource("9_5v1tr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.37921, 0.43330455, -106.507576)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hotspots/PuzzleHotspot2"]
-transform = Transform3D(2.865, 0, 0, 0, 2.865, 0, 0, 0, 2.865, 0, 0.29422808, 0)
-shape = SubResource("SphereShape3D_0fj1v")
-debug_color = Color(1, 0, 0, 1)
-
-[node name="Sprite3D" type="Sprite3D" parent="Hotspots/PuzzleHotspot2" node_paths=PackedStringArray("player")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07534504, 3.9208353, 0.004722595)
-billboard = 1
-texture = ExtResource("10_0fj1v")
-script = ExtResource("11_ikia7")
-player = NodePath("../../../Ship")
-max_distance = 50.785
-max_scale = 10.52
-
-[node name="PuzzleHotspot3" parent="Hotspots" instance=ExtResource("9_5v1tr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -100.02896, 0.43330455, -284.37015)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hotspots/PuzzleHotspot3"]
-transform = Transform3D(2.865, 0, 0, 0, 2.865, 0, 0, 0, 2.865, 0, 0.29422808, 0)
-shape = SubResource("SphereShape3D_0fj1v")
-debug_color = Color(1, 0, 0, 1)
-
-[node name="Sprite3D" type="Sprite3D" parent="Hotspots/PuzzleHotspot3" node_paths=PackedStringArray("player")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07534504, 3.9208353, 0.004722595)
-billboard = 1
-texture = ExtResource("10_0fj1v")
-script = ExtResource("11_ikia7")
-player = NodePath("../../../Ship")
-max_distance = 50.785
-max_scale = 10.52
-
 [connection signal="body_entered" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_entered"]
 [connection signal="body_exited" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_exited"]
 [connection signal="body_entered" from="Hotspots/PuzzleHotspot" to="." method="_on_puzzle_hotspot_body_entered"]
-[connection signal="body_entered" from="Hotspots/PuzzleHotspot2" to="." method="_on_puzzle_hotspot_body_entered"]
-[connection signal="body_entered" from="Hotspots/PuzzleHotspot3" to="." method="_on_puzzle_hotspot_body_entered"]
