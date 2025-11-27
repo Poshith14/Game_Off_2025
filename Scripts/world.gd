@@ -1,10 +1,12 @@
 extends Node3D
 
 @onready var ship: RigidBody3D = $Ship
-@onready var label_3d: Label3D = $"Rabbit-402/Actionable/Label3D"
+@onready var label_3d: Label3D = $Label3D
 @onready var puzzle: Node2D = $CanvasLayer/Puzzle
 @onready var canvas_layer: CanvasLayer = $CanvasLayer
 @onready var puzzle_hotspot: Area3D = $Hotspots/PuzzleHotspot
+@onready var actionable: Area3D = $"Rabbit-402/Actionable"
+@onready var actionable_2: Area3D = $"Rabbit-402/Actionable2"
 
 var puzzle_scene := preload("res://Scenes/puzzle.tscn")
 var current_puzzle: Node2D = null
@@ -50,3 +52,11 @@ func _on_puzzle_done():
 	canvas_layer.visible = false
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	puzzle_hotspot.queue_free()
+	actionable.queue_free()
+	actionable_2.monitoring = true
+
+
+func _on_actionable_2_body_entered(body: Node3D) -> void:
+	if body.is_in_group("player"):
+		await get_tree().create_timer(10).timeout
+		get_tree().quit()

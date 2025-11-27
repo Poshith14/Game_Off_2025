@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://bw7v3j1uxu4vv"]
+[gd_scene load_steps=21 format=3 uid="uid://bw7v3j1uxu4vv"]
 
 [ext_resource type="Script" uid="uid://dmr3u6okxfvsv" path="res://Scripts/world.gd" id="1_fo5ed"]
 [ext_resource type="MeshLibrary" uid="uid://cg4ww75s7ci0m" path="res://Scenes/tiles set.tres" id="1_go701"]
@@ -7,12 +7,26 @@
 [ext_resource type="PackedScene" uid="uid://lpj5kn8q7yt" path="res://Scenes/actionable.tscn" id="5_5ukr8"]
 [ext_resource type="PackedScene" uid="uid://b2bl801q37blq" path="res://Scenes/ship.tscn" id="5_fo5ed"]
 [ext_resource type="Resource" uid="uid://becrdmf6urgg4" path="res://Dialogues/Opening.dialogue" id="6_o06y3"]
+[ext_resource type="Resource" uid="uid://c356jnlw43vqr" path="res://Dialogues/Ending.dialogue" id="7_7yui6"]
 [ext_resource type="PackedScene" uid="uid://ct3rhdiabkqqt" path="res://Scenes/puzzle.tscn" id="8_k7acu"]
 [ext_resource type="PackedScene" uid="uid://dlnptdchmluxl" path="res://Scenes/puzzle_hotspot.tscn" id="9_5v1tr"]
-[ext_resource type="Texture2D" uid="uid://c5lslrduw6ai6" path="res://icon.svg" id="10_0fj1v"]
+[ext_resource type="Texture2D" uid="uid://d3246ysgmd810" path="res://Assets/arrow.png" id="11_c5t2i"]
 [ext_resource type="Script" uid="uid://bcqin48226ok3" path="res://Scripts/hotspot_indic.gd" id="11_ikia7"]
+[ext_resource type="AudioStream" uid="uid://y37n5r4niovv" path="res://Assets/Mono OCEAN (light waves, outside boat).mp3" id="13_c5t2i"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ikia7"]
+sky_top_color = Color(0.5147465, 0.7307491, 0.9667769, 1)
+sky_horizon_color = Color(0.7044866, 0.91831344, 0.9899443, 1)
+sky_curve = 0.029421875
+ground_curve = 0.016245043
+sun_curve = 0.040191513
+
+[sub_resource type="Sky" id="Sky_7yui6"]
+sky_material = SubResource("ProceduralSkyMaterial_ikia7")
 
 [sub_resource type="Environment" id="Environment_5a7ea"]
+background_mode = 2
+sky = SubResource("Sky_7yui6")
 
 [sub_resource type="Compositor" id="Compositor_k7acu"]
 
@@ -59,7 +73,7 @@ data = {
 metadata/_editor_floor_ = Vector3(0, 4, 0)
 
 [node name="Water" parent="Environment" instance=ExtResource("2_go701")]
-transform = Transform3D(1000, 0, 0, 0, 6.005, 0, 0, 0, 1000, 0.025, -0.486, -5.549)
+transform = Transform3D(80.754, 0, 0, 0, 1, 0, 0, 0, 124.994, 0.025, 0.469, -5.549)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.854477, 0.5194893, 0, -0.5194893, 0.854477, 0, 15.931986, 2.570077)
@@ -79,15 +93,16 @@ dialogue_resource = ExtResource("6_o06y3")
 transform = Transform3D(5.76, 0, 1.7303762e-08, 0, 5.76, 0, -1.7303762e-08, 0, 5.76, 0, 0, 0)
 shape = SubResource("SphereShape3D_o06y3")
 
-[node name="Label3D" type="Label3D" parent="Rabbit-402/Actionable"]
-transform = Transform3D(0.5037302, 0, 0.006972288, 0, 0.5037784, 0, -0.0069722896, 0, 0.5037301, 0.051315308, 0.68003684, 0.56926346)
-visible = false
-pixel_size = 0.007
-billboard = 1
-text = "Press Z"
+[node name="Actionable2" parent="Rabbit-402" instance=ExtResource("5_5ukr8")]
+monitoring = false
+dialogue_resource = ExtResource("7_7yui6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rabbit-402/Actionable2"]
+transform = Transform3D(5.76, 0, 1.7303762e-08, 0, 5.76, 0, -1.7303762e-08, 0, 5.76, 0, 0, 0)
+shape = SubResource("SphereShape3D_o06y3")
 
 [node name="Ship" parent="." groups=["player"] instance=ExtResource("5_fo5ed")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4884777, -0.7198413, -101.902275)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4884777, -0.6328247, -101.902275)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 layer = 10
@@ -108,7 +123,7 @@ scale = Vector2(2.945, 2.945)
 [node name="Hotspots" type="Node3D" parent="."]
 
 [node name="PuzzleHotspot" parent="Hotspots" instance=ExtResource("9_5v1tr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.306374, 0.43330455, -388.68677)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.306374, 0.43330455, -189.03973)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hotspots/PuzzleHotspot"]
 transform = Transform3D(2.865, 0, 0, 0, 2.865, 0, 0, 0, 2.865, 0, 0.29422808, 0)
@@ -116,14 +131,30 @@ shape = SubResource("SphereShape3D_0fj1v")
 debug_color = Color(1, 0, 0, 1)
 
 [node name="Sprite3D" type="Sprite3D" parent="Hotspots/PuzzleHotspot" node_paths=PackedStringArray("player")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07534504, 3.9208353, 0.004722595)
+transform = Transform3D(17.175, 0, 0, 0, 17.175, 0, 0, 0, 17.175, -0.07534504, 3.9208353, 0.004722595)
 billboard = 1
-texture = ExtResource("10_0fj1v")
+texture_filter = 0
+texture = ExtResource("11_c5t2i")
 script = ExtResource("11_ikia7")
 player = NodePath("../../../Ship")
 max_distance = 50.785
 max_scale = 10.52
 
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(-0.99985254, 0, 0.017173316, 0, 1.0000002, 0, -0.017173316, 0, -0.99985254, -1.241856, 2.4873152, -84.1788)
+visible = false
+pixel_size = 0.007
+billboard = 1
+text = "Press Z"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_c5t2i")
+volume_db = -14.855
+autoplay = true
+parameters/looping = false
+
 [connection signal="body_entered" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_entered"]
 [connection signal="body_exited" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_exited"]
+[connection signal="body_entered" from="Rabbit-402/Actionable2" to="." method="_on_actionable_2_body_entered"]
+[connection signal="body_exited" from="Rabbit-402/Actionable2" to="." method="_on_actionable_body_exited"]
 [connection signal="body_entered" from="Hotspots/PuzzleHotspot" to="." method="_on_puzzle_hotspot_body_entered"]
