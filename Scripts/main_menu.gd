@@ -1,7 +1,6 @@
 extends Control
 
 @onready var play: Button = $Play
-@onready var credits: Button = $Credits
 @onready var exit: Button = $Exit
 
 

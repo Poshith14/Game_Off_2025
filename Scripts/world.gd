@@ -11,10 +11,10 @@ extends Node3D
 var puzzle_scene := preload("res://Scenes/puzzle.tscn")
 var current_puzzle: Node2D = null
 
-func _ready():
+#func _ready():
 	# Connect once safely
-	if puzzle.has_signal("puzzle_done"):
-		puzzle.connect("puzzle_done", Callable(self, "_on_puzzle_done"))
+	#if puzzle.has_signal("puzzle_done"):
+		#puzzle.connect("puzzle_done", Callable(self, "_on_puzzle_done"))
 
 
 func _on_actionable_body_entered(body: Node3D) -> void:

@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://bw7v3j1uxu4vv"]
+[gd_scene load_steps=23 format=3 uid="uid://bw7v3j1uxu4vv"]
 
 [ext_resource type="Script" uid="uid://dmr3u6okxfvsv" path="res://Scripts/world.gd" id="1_fo5ed"]
 [ext_resource type="MeshLibrary" uid="uid://cg4ww75s7ci0m" path="res://Scenes/tiles set.tres" id="1_go701"]
@@ -10,6 +10,7 @@
 [ext_resource type="Resource" uid="uid://c356jnlw43vqr" path="res://Dialogues/Ending.dialogue" id="7_7yui6"]
 [ext_resource type="PackedScene" uid="uid://ct3rhdiabkqqt" path="res://Scenes/puzzle.tscn" id="8_k7acu"]
 [ext_resource type="PackedScene" uid="uid://dlnptdchmluxl" path="res://Scenes/puzzle_hotspot.tscn" id="9_5v1tr"]
+[ext_resource type="FontFile" uid="uid://c7m0w1ttxsndo" path="res://Assets/Kenney Pixel Square.ttf" id="10_e0ngr"]
 [ext_resource type="Texture2D" uid="uid://d3246ysgmd810" path="res://Assets/arrow.png" id="11_c5t2i"]
 [ext_resource type="Script" uid="uid://bcqin48226ok3" path="res://Scripts/hotspot_indic.gd" id="11_ikia7"]
 [ext_resource type="AudioStream" uid="uid://y37n5r4niovv" path="res://Assets/Mono OCEAN (light waves, outside boat).mp3" id="13_c5t2i"]
@@ -33,6 +34,11 @@ sky = SubResource("Sky_7yui6")
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_ikia7"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_o06y3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kn0ld"]
+font = ExtResource("10_e0ngr")
+font_size = 22
+font_color = Color(0.34493586, 0.14714211, 0.031725023, 1)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_0fj1v"]
 
@@ -119,6 +125,22 @@ color = Color(0, 0, 0, 0.6156863)
 [node name="Puzzle" parent="CanvasLayer" instance=ExtResource("8_k7acu")]
 position = Vector2(1545.0001, 506.00003)
 scale = Vector2(2.945, 2.945)
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 556.0
+offset_top = 506.0
+offset_right = 1030.0
+offset_bottom = 542.0
+text = "USE MOUSE TO ADJUST FREQUENCY"
+label_settings = SubResource("LabelSettings_kn0ld")
+
+[node name="Label2" type="Label" parent="CanvasLayer"]
+offset_left = 563.0
+offset_top = 833.0
+offset_right = 1046.0
+offset_bottom = 869.0
+text = "USE Q AND E TO ADJUST WAVE LINES"
+label_settings = SubResource("LabelSettings_kn0ld")
 
 [node name="Hotspots" type="Node3D" parent="."]
 
