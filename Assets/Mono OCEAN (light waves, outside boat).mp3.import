@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://y37n5r4niovv"
+path="res://.godot/imported/Mono OCEAN (light waves, outside boat).mp3-f4396f69daa49ef5fbee01f170d98869.mp3str"
+
+[deps]
+
+source_file="res://Assets/Mono OCEAN (light waves, outside boat).mp3"
+dest_files=["res://.godot/imported/Mono OCEAN (light waves, outside boat).mp3-f4396f69daa49ef5fbee01f170d98869.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,121 @@
+[gd_scene load_steps=40 format=3 uid="uid://fabkvu2j063t"]
+
+[ext_resource type="PackedScene" uid="uid://gkqomnk0e4uv" path="res://Assets/Map assets 3D/block-grass-corner-low.fbx" id="1_6kra7"]
+[ext_resource type="PackedScene" uid="uid://cnejd3sdc4ohw" path="res://Assets/Map assets 3D/block-grass-corner-overhang-low.fbx" id="2_e8q2b"]
+[ext_resource type="PackedScene" uid="uid://xgwwgclby051" path="res://Assets/Map assets 3D/block-grass-corner-overhang.fbx" id="3_ad5jo"]
+[ext_resource type="PackedScene" uid="uid://8jkuss58vx4q" path="res://Assets/Map assets 3D/block-grass-curve-half.fbx" id="4_t42iq"]
+[ext_resource type="PackedScene" uid="uid://xeo36pq8utb1" path="res://Assets/Map assets 3D/block-grass-curve-low.fbx" id="5_cduxv"]
+[ext_resource type="PackedScene" uid="uid://deas3ykb7fr8" path="res://Assets/Map assets 3D/block-grass-curve.fbx" id="6_txggo"]
+[ext_resource type="PackedScene" uid="uid://re8ebja44lu3" path="res://Assets/Map assets 3D/block-grass-edge.fbx" id="7_6rstp"]
+[ext_resource type="PackedScene" uid="uid://ctl36upyk704s" path="res://Assets/Map assets 3D/block-grass-hexagon.fbx" id="8_f03t8"]
+[ext_resource type="PackedScene" uid="uid://dtht8de6joc16" path="res://Assets/Map assets 3D/block-grass-large-slope-narrow.fbx" id="9_v6q00"]
+[ext_resource type="PackedScene" uid="uid://do0atbvjub2f6" path="res://Assets/Map assets 3D/block-grass-large-slope-steep-narrow.fbx" id="10_awp2k"]
+[ext_resource type="PackedScene" uid="uid://iyy5cg7gloxe" path="res://Assets/Map assets 3D/block-grass-large-slope-steep.fbx" id="11_a6gpu"]
+[ext_resource type="PackedScene" uid="uid://bx6jia1mb1y" path="res://Assets/Map assets 3D/block-grass-large-slope.fbx" id="12_iw86k"]
+[ext_resource type="PackedScene" uid="uid://cj65as6xoa0m6" path="res://Assets/Map assets 3D/block-grass-large-tall.fbx" id="13_g8bhp"]
+[ext_resource type="PackedScene" uid="uid://dc0o02i7epoor" path="res://Assets/Map assets 3D/block-grass-large.fbx" id="14_8iq22"]
+[ext_resource type="PackedScene" uid="uid://bsunmu2injbsh" path="res://Assets/Map assets 3D/grass.fbx" id="15_ua7xl"]
+[ext_resource type="PackedScene" uid="uid://rus1k3eal64r" path="res://Assets/Map assets 3D/mushrooms.fbx" id="16_sqo31"]
+[ext_resource type="PackedScene" uid="uid://b3accfaxh04gv" path="res://Assets/Map assets 3D/block-grass-long.fbx" id="17_lyipk"]
+[ext_resource type="PackedScene" uid="uid://bvgv82ncoi7ek" path="res://Assets/Map assets 3D/block-grass-low-hexagon.fbx" id="18_25cj6"]
+[ext_resource type="PackedScene" uid="uid://dkhuw6kt7s52m" path="res://Assets/Map assets 3D/block-grass-low-large.fbx" id="19_357ad"]
+[ext_resource type="PackedScene" uid="uid://bvkl2e8ukbjif" path="res://Assets/Map assets 3D/block-grass-low-long.fbx" id="20_8tlwu"]
+[ext_resource type="PackedScene" uid="uid://c3cuvi7q5ei0q" path="res://Assets/Map assets 3D/block-grass-low-narrow.fbx" id="21_fxbxu"]
+[ext_resource type="PackedScene" uid="uid://bf0doxaao0h7t" path="res://Assets/Map assets 3D/block-grass-low.fbx" id="22_l47b4"]
+[ext_resource type="PackedScene" uid="uid://cl0bb08irdi6" path="res://Assets/Map assets 3D/block-grass-narrow.fbx" id="23_vtlea"]
+[ext_resource type="PackedScene" uid="uid://4lohin8d67ik" path="res://Assets/Map assets 3D/block-grass-overhang-corner.fbx" id="24_86cbx"]
+[ext_resource type="PackedScene" uid="uid://cqdiv1pmbe40x" path="res://Assets/Map assets 3D/block-grass-overhang-edge.fbx" id="25_t3w57"]
+[ext_resource type="PackedScene" uid="uid://bkpiq56aefr2j" path="res://Assets/Map assets 3D/block-grass-overhang-hexagon.fbx" id="26_yfjh0"]
+[ext_resource type="PackedScene" uid="uid://bp3h6ly4p1uyk" path="res://Assets/Map assets 3D/block-grass-overhang-large-slope-narrow.fbx" id="27_0fr08"]
+[ext_resource type="PackedScene" uid="uid://d0o43ru43if60" path="res://Assets/Map assets 3D/block-grass-overhang-large-slope-steep-narrow.fbx" id="28_hn7vy"]
+[ext_resource type="PackedScene" uid="uid://bj6besa7d1xpf" path="res://Assets/Map assets 3D/block-grass-overhang-large-slope-steep.fbx" id="29_28shi"]
+[ext_resource type="PackedScene" uid="uid://d5pvvsi0t8kf" path="res://Assets/Map assets 3D/block-grass-overhang-large-slope.fbx" id="30_dt8ot"]
+[ext_resource type="PackedScene" uid="uid://c7pbscm4tphk0" path="res://Assets/Map assets 3D/block-grass-overhang-large-tall.fbx" id="31_2tr8o"]
+[ext_resource type="PackedScene" uid="uid://8osm63i0xn7y" path="res://Assets/Map assets 3D/block-grass-overhang-large.fbx" id="32_doygp"]
+[ext_resource type="PackedScene" uid="uid://csudtv8auo1n4" path="res://Assets/Map assets 3D/block-grass-overhang-long.fbx" id="33_61t55"]
+[ext_resource type="PackedScene" uid="uid://edsigm7ilnen" path="res://Assets/Map assets 3D/block-grass-overhang-low-hexagon.fbx" id="34_fipu7"]
+[ext_resource type="PackedScene" uid="uid://b5cwws6emdn0l" path="res://Assets/Map assets 3D/block-grass-overhang-low-large.fbx" id="35_s7pvi"]
+[ext_resource type="PackedScene" uid="uid://ctjm6ty2eq88m" path="res://Assets/Map assets 3D/block-grass-overhang-low-long.fbx" id="36_piojr"]
+[ext_resource type="PackedScene" uid="uid://c8tea5yn6grox" path="res://Assets/Map assets 3D/block-grass-overhang-low-narrow.fbx" id="37_ix0c2"]
+[ext_resource type="PackedScene" uid="uid://c0wd43oj878oi" path="res://Assets/Map assets 3D/block-grass-overhang-low.fbx" id="38_7qm6d"]
+[ext_resource type="PackedScene" uid="uid://dnshuqo2slqpc" path="res://Assets/Map assets 3D/block-grass-overhang-narrow.fbx" id="39_1niwr"]
+
+[node name="Tiles" type="Node3D"]
+
+[node name="block-grass-corner-low" parent="." instance=ExtResource("1_6kra7")]
+
+[node name="block-grass-corner-overhang-low" parent="." instance=ExtResource("2_e8q2b")]
+
+[node name="block-grass-corner-overhang" parent="." instance=ExtResource("3_ad5jo")]
+
+[node name="block-grass-curve-half" parent="." instance=ExtResource("4_t42iq")]
+
+[node name="block-grass-curve-low" parent="." instance=ExtResource("5_cduxv")]
+
+[node name="block-grass-curve" parent="." instance=ExtResource("6_txggo")]
+
+[node name="block-grass-edge" parent="." instance=ExtResource("7_6rstp")]
+
+[node name="block-grass-hexagon" parent="." instance=ExtResource("8_f03t8")]
+
+[node name="block-grass-large-slope-narrow" parent="." instance=ExtResource("9_v6q00")]
+
+[node name="block-grass-large-slope-steep-narrow" parent="." instance=ExtResource("10_awp2k")]
+
+[node name="block-grass-large-slope-steep" parent="." instance=ExtResource("11_a6gpu")]
+
+[node name="block-grass-large-slope" parent="." instance=ExtResource("12_iw86k")]
+
+[node name="block-grass-large-tall" parent="." instance=ExtResource("13_g8bhp")]
+
+[node name="block-grass-large" parent="." instance=ExtResource("14_8iq22")]
+
+[node name="grass" parent="." instance=ExtResource("15_ua7xl")]
+
+[node name="mushrooms" parent="." instance=ExtResource("16_sqo31")]
+
+[node name="block-grass-long" parent="." instance=ExtResource("17_lyipk")]
+
+[node name="block-grass-low-hexagon" parent="." instance=ExtResource("18_25cj6")]
+
+[node name="block-grass-low-large" parent="." instance=ExtResource("19_357ad")]
+
+[node name="block-grass-low-long" parent="." instance=ExtResource("20_8tlwu")]
+
+[node name="block-grass-low-narrow" parent="." instance=ExtResource("21_fxbxu")]
+
+[node name="block-grass-low" parent="." instance=ExtResource("22_l47b4")]
+
+[node name="block-grass-narrow" parent="." instance=ExtResource("23_vtlea")]
+
+[node name="block-grass-overhang-corner" parent="." instance=ExtResource("24_86cbx")]
+
+[node name="block-grass-overhang-edge" parent="." instance=ExtResource("25_t3w57")]
+
+[node name="block-grass-overhang-hexagon" parent="." instance=ExtResource("26_yfjh0")]
+
+[node name="block-grass-overhang-large-slope-narrow" parent="." instance=ExtResource("27_0fr08")]
+
+[node name="block-grass-overhang-large-slope-steep-narrow" parent="." instance=ExtResource("28_hn7vy")]
+
+[node name="block-grass-overhang-large-slope-steep" parent="." instance=ExtResource("29_28shi")]
+
+[node name="block-grass-overhang-large-slope" parent="." instance=ExtResource("30_dt8ot")]
+
+[node name="block-grass-overhang-large-tall" parent="." instance=ExtResource("31_2tr8o")]
+
+[node name="block-grass-overhang-large" parent="." instance=ExtResource("32_doygp")]
+
+[node name="block-grass-overhang-long" parent="." instance=ExtResource("33_61t55")]
+
+[node name="block-grass-overhang-low-hexagon" parent="." instance=ExtResource("34_fipu7")]
+
+[node name="block-grass-overhang-low-large" parent="." instance=ExtResource("35_s7pvi")]
+
+[node name="block-grass-overhang-low-long" parent="." instance=ExtResource("36_piojr")]
+
+[node name="block-grass-overhang-low-narrow" parent="." instance=ExtResource("37_ix0c2")]
+
+[node name="block-grass-overhang-low" parent="." instance=ExtResource("38_7qm6d")]
+
+[node name="block-grass-overhang-narrow" parent="." instance=ExtResource("39_1niwr")]
