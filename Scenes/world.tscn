@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://bw7v3j1uxu4vv"]
+[gd_scene load_steps=27 format=3 uid="uid://bw7v3j1uxu4vv"]
 
 [ext_resource type="Script" uid="uid://dmr3u6okxfvsv" path="res://Scripts/world.gd" id="1_fo5ed"]
 [ext_resource type="MeshLibrary" uid="uid://cg4ww75s7ci0m" path="res://Scenes/tiles set.tres" id="1_go701"]
@@ -41,6 +41,48 @@ font_size = 22
 font_color = Color(0.34493586, 0.14714211, 0.031725023, 1)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_0fj1v"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_e0ngr"]
+font_size = 118
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kn0ld"]
+bg_color = Color(0, 0.4, 0.7294118, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.83137256, 0.8745098, 0.9254902, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hgpy0"]
+bg_color = Color(0, 0.27058825, 0.5058824, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.83137256, 0.8745098, 0.9254902, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t2t4p"]
+bg_color = Color(0.34901962, 0.65882355, 1, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.83137256, 0.8745098, 0.9254902, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [node name="World" type="Node3D"]
 script = ExtResource("1_fo5ed")
@@ -175,8 +217,58 @@ volume_db = -14.855
 autoplay = true
 parameters/looping = false
 
+[node name="end screen" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="end screen"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="end screen/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -722.0
+offset_top = -260.0
+offset_right = 837.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("10_e0ngr")
+text = "THANKS FOR PLAYING!"
+label_settings = SubResource("LabelSettings_e0ngr")
+
+[node name="Button" type="Button" parent="end screen/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -173.99994
+offset_top = 67.0
+offset_right = 178.65503
+offset_bottom = 222.70001
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.955, 0.955)
+theme_override_fonts/font = ExtResource("10_e0ngr")
+theme_override_font_sizes/font_size = 91
+theme_override_styles/normal = SubResource("StyleBoxFlat_kn0ld")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hgpy0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_t2t4p")
+text = " QUIT"
+
 [connection signal="body_entered" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_entered"]
 [connection signal="body_exited" from="Rabbit-402/Actionable" to="." method="_on_actionable_body_exited"]
 [connection signal="body_entered" from="Rabbit-402/Actionable2" to="." method="_on_actionable_2_body_entered"]
-[connection signal="body_exited" from="Rabbit-402/Actionable2" to="." method="_on_actionable_body_exited"]
+[connection signal="body_exited" from="Rabbit-402/Actionable2" to="." method="_on_actionable_2_body_exited"]
 [connection signal="body_entered" from="Hotspots/PuzzleHotspot" to="." method="_on_puzzle_hotspot_body_entered"]
+[connection signal="pressed" from="end screen/ColorRect/Button" to="." method="_on_button_pressed"]

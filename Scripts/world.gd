@@ -7,9 +7,12 @@ extends Node3D
 @onready var puzzle_hotspot: Area3D = $Hotspots/PuzzleHotspot
 @onready var actionable: Area3D = $"Rabbit-402/Actionable"
 @onready var actionable_2: Area3D = $"Rabbit-402/Actionable2"
+@onready var end_screen: CanvasLayer = $"end screen"
 
 var puzzle_scene := preload("res://Scenes/puzzle.tscn")
 var current_puzzle: Node2D = null
+var player_in_area = false
+var timer_start = false
 
 #func _ready():
 	# Connect once safely
@@ -58,5 +61,23 @@ func _on_puzzle_done():
 
 func _on_actionable_2_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
-		await get_tree().create_timer(10).timeout
-		get_tree().quit()
+		player_in_area = true
+
+
+func _on_actionable_2_body_exited(body: Node3D) -> void:
+	if body.is_in_group("player"):
+		player_in_area = false
+		
+func _process(delta: float) -> void:
+	if player_in_area and not timer_start and Input.is_action_just_pressed("Interact"):
+		quit_timer_start()
+	
+func quit_timer_start():
+	timer_start = true
+	await get_tree().create_timer(10).timeout
+	end_screen.visible = true
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+
+
+func _on_button_pressed() -> void:
+	get_tree().quit()
